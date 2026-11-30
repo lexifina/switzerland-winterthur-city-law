@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Winterthur: systematic collection (winterthur.tlex.ch) · `switzerland/zurich/winterthur/acts`
 
-- The official source last read and every act held here checked against it: **2026-11-29 06:57 UTC**.
+- The official source last read and every act held here checked against it: **2026-11-30 07:03 UTC**.
 - Acts held here: 151; current at the source: 151; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 22 of the 151 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 112 (held here, no longer at the source: 110, in force later: 2); with no reason: 0.
+- Not published: 110 (held here, no longer at the source: 110); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
