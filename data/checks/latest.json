@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:27:53Z",
+ "generated": "2026-12-04T06:32:04Z",
  "latest": {
   "lexwork-winterthur-city|switzerland/zurich/winterthur/acts": {
    "attempt": 1,
@@ -23,11 +23,11 @@
     "repo": 151,
     "source_in_scope": 151
    },
-   "check_id": "ch-lexwork-winterthur-city-20261203T062303Z",
+   "check_id": "ch-lexwork-winterthur-city-20261204T062727Z",
    "commits": null,
    "corpus": "switzerland/zurich/winterthur/acts",
    "error": null,
-   "finished": "2026-12-03T06:23:42Z",
+   "finished": "2026-12-04T06:28:03Z",
    "flags": [],
    "gap": 110,
    "note": "winterthur.tlex.ch: index of 269 acts (269 in force); held 151; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 110 published only as PDF; 22 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
@@ -47,7 +47,7 @@
    },
    "snapshot": "269 entries, 269 in force (winterthur.tlex.ch)",
    "source": "lexwork-winterthur-city",
-   "started": "2026-12-03T06:23:03Z",
+   "started": "2026-12-04T06:27:27Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 22,
-    "versions_checked": 35,
+    "versions_checked": 44,
     "versions_differ": 0
    }
   }
