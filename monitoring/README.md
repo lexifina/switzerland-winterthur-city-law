@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Winterthur: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-05 06:21 UTC, Winterthur: Systematische Sammlung (winterthur.tlex.ch): 30 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 112 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-06 06:31 UTC, Winterthur: Systematische Sammlung (winterthur.tlex.ch): 30 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 110 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Winterthur: Systematische Sammlung (winterthur.tlex.ch)](https://winterthur.tlex.ch/) | `<act>/` | täglich | 2026-12-05 06:21 UTC | keine Änderung | beobachtet |
+| [Winterthur: Systematische Sammlung (winterthur.tlex.ch)](https://winterthur.tlex.ch/) | `<act>/` | täglich | 2026-12-06 06:31 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 06:30](checks/2026-12.md#ch-lexwork-winterthur-city-20261206t063039z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
 | [2026-12-05 06:20](checks/2026-12.md#ch-lexwork-winterthur-city-20261205t062057z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 112 (0) | keine Änderung | — |
 | [2026-12-04 06:27](checks/2026-12.md#ch-lexwork-winterthur-city-20261204t062727z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
 | [2026-12-03 06:23](checks/2026-12.md#ch-lexwork-winterthur-city-20261203t062303z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
