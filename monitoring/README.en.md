@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Winterthur only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-07 06:25 UTC, Winterthur: systematic collection (winterthur.tlex.ch): 30 addresses read; 0 added, 0 changed, 0 removed; no change; 110 not published, 0 of them with no reason.
+**Last check:** 2026-12-08 06:30 UTC, Winterthur: systematic collection (winterthur.tlex.ch): 30 addresses read; 0 added, 0 changed, 0 removed; no change; 110 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Winterthur: systematic collection (winterthur.tlex.ch)](https://winterthur.tlex.ch/) | `<act>/` | daily | 2026-12-07 06:25 UTC | no change | watched |
+| [Winterthur: systematic collection (winterthur.tlex.ch)](https://winterthur.tlex.ch/) | `<act>/` | daily | 2026-12-08 06:30 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 06:29](checks/2026-12.md#ch-lexwork-winterthur-city-20261208t062955z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | no change | — |
 | [2026-12-07 06:25](checks/2026-12.md#ch-lexwork-winterthur-city-20261207t062510z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | no change | — |
 | [2026-12-06 06:30](checks/2026-12.md#ch-lexwork-winterthur-city-20261206t063039z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | no change | — |
 | [2026-12-05 06:20](checks/2026-12.md#ch-lexwork-winterthur-city-20261205t062057z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 112 (0) | no change | — |
