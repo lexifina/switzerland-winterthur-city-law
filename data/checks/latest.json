@@ -1,43 +1,25 @@
 {
- "generated": "2026-12-10T00:56:35Z",
+ "generated": "2026-12-11T15:10:39Z",
  "latest": {
   "lexwork-winterthur-city|switzerland/zurich/winterthur/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 22,
-    "current": 151,
-    "gone": 0,
-    "held": 151,
-    "not_at_source": 110,
-    "out_of_scope": 8,
-    "pending": 0,
-    "repo": 151,
-    "source_in_scope": 151
-   },
-   "check_id": "ch-lexwork-winterthur-city-20261210T005230Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-winterthur-city-20261211T150718Z",
    "commits": null,
    "corpus": "switzerland/zurich/winterthur/acts",
-   "error": null,
-   "finished": "2026-12-10T00:53:06Z",
+   "error": "RuntimeError: switzerland-winterthur-city-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:07:20Z",
    "flags": [],
-   "gap": 110,
-   "note": "winterthur.tlex.ch: index of 269 acts (269 in force); held 151; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 110 published only as PDF; 22 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "gap": 0,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 30,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -45,32 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "269 entries, 269 in force (winterthur.tlex.ch)",
+   "snapshot": null,
    "source": "lexwork-winterthur-city",
-   "started": "2026-12-10T00:52:30Z",
+   "started": "2026-12-11T15:07:18Z",
    "unexplained": 0,
-   "update": {
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 0,
-    "parts": [],
-    "pdf_only": 0,
-    "re_read": 0,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [],
-    "held": 151,
-    "method": "each act compared this check (22 of 151: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from winterthur.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {},
-    "not_compared_why": null,
-    "ok": true,
-    "swept": 22,
-    "versions_checked": 35,
-    "versions_differ": 0
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"

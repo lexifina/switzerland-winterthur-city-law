@@ -6,18 +6,26 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Winterthur: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-10 00:53 UTC, Winterthur: Systematische Sammlung (winterthur.tlex.ch): 30 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 110 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-11 15:07 UTC, Winterthur: Systematische Sammlung (winterthur.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Winterthur: Systematische Sammlung (winterthur.tlex.ch)](https://winterthur.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:53 UTC | keine Änderung | beobachtet |
+| [Winterthur: Systematische Sammlung (winterthur.tlex.ch)](https://winterthur.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:53 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:07](checks/2026-12.md#ch-lexwork-winterthur-city-20261211t150718z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 14:07](checks/2026-12.md#ch-lexwork-winterthur-city-20261211t140736z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 13:07](checks/2026-12.md#ch-lexwork-winterthur-city-20261211t130743z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 12:08](checks/2026-12.md#ch-lexwork-winterthur-city-20261211t120828z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 11:22](checks/2026-12.md#ch-lexwork-winterthur-city-20261211t112222z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 10:07](checks/2026-12.md#ch-lexwork-winterthur-city-20261211t100723z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 09:07](checks/2026-12.md#ch-lexwork-winterthur-city-20261211t090722z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 05:30](checks/2026-12.md#ch-lexwork-winterthur-city-20261211t053010z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-10 00:52](checks/2026-12.md#ch-lexwork-winterthur-city-20261210t005230z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
 | [2026-12-09 16:21](checks/2026-12.md#ch-lexwork-winterthur-city-20261209t162117z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
 | [2026-12-08 06:29](checks/2026-12.md#ch-lexwork-winterthur-city-20261208t062955z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
