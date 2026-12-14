@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T15:10:56Z",
+ "generated": "2026-12-14T15:11:41Z",
  "latest": {
   "lexwork-winterthur-city|switzerland/zurich/winterthur/acts": {
-   "attempt": 5,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-winterthur-city-20261213T150737Z",
+   "check_id": "ch-lexwork-winterthur-city-20261214T150800Z",
    "commits": null,
    "corpus": "switzerland/zurich/winterthur/acts",
    "error": "RuntimeError: switzerland-winterthur-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-13T15:07:39Z",
+   "finished": "2026-12-14T15:08:02Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-winterthur-city",
-   "started": "2026-12-13T15:07:37Z",
+   "started": "2026-12-14T15:08:00Z",
    "unexplained": 0,
    "verify": null
   }
