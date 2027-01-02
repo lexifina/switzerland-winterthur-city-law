@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Winterthur only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:07 UTC, Winterthur: systematic collection (winterthur.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:08 UTC, Winterthur: systematic collection (winterthur.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t150759z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:08](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t140827z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t130737z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:09](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t120939z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t110700z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t100707z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:08](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t080823z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:01](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t050106z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:09](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t140902z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:08](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t130816z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t120749z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t110746z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t100750z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t090757z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t080752z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:20](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t052012z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:10](checks/2026-12.md#ch-lexwork-winterthur-city-20261231t111058z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-winterthur-city-20261231t051759z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-winterthur-city-20261229t150745z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-winterthur-city-20261229t140751z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-winterthur-city-20261229t130749z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 06:30](checks/2026-12.md#ch-lexwork-winterthur-city-20261206t063039z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | no change | — |
 | [2026-12-05 06:20](checks/2026-12.md#ch-lexwork-winterthur-city-20261205t062057z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 112 (0) | no change | — |
 | [2026-12-04 06:27](checks/2026-12.md#ch-lexwork-winterthur-city-20261204t062727z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | no change | — |
-| [2026-12-03 06:23](checks/2026-12.md#ch-lexwork-winterthur-city-20261203t062303z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | no change | — |
-| [2026-12-02 06:32](checks/2026-12.md#ch-lexwork-winterthur-city-20261202t063254z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | no change | — |
-| [2026-12-01 06:59](checks/2026-12.md#ch-lexwork-winterthur-city-20261201t065950z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | no change | — |
-| [2026-11-30 07:02](checks/2026-11.md#ch-lexwork-winterthur-city-20261130t070213z) | lexwork-winterthur-city | 43 | 0 | 0 | 0 | 110 (0) | no change | — |
 
 ## Check it yourself
 

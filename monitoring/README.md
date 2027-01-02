@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Winterthur: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-29 15:07 UTC, Winterthur: Systematische Sammlung (winterthur.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2027-01-02 15:08 UTC, Winterthur: Systematische Sammlung (winterthur.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,24 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t150759z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 14:08](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t140827z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 13:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t130737z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 12:09](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t120939z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 11:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t110700z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 10:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t100707z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 08:08](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t080823z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 05:01](checks/2027-01.md#ch-lexwork-winterthur-city-20270102t050106z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 14:09](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t140902z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 13:08](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t130816z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t120749z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t110746z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t100750z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t090757z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t080752z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 05:20](checks/2027-01.md#ch-lexwork-winterthur-city-20270101t052012z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 11:10](checks/2026-12.md#ch-lexwork-winterthur-city-20261231t111058z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-winterthur-city-20261231t051759z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-winterthur-city-20261229t150745z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-winterthur-city-20261229t140751z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-winterthur-city-20261229t130749z) | lexwork-winterthur-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -126,10 +144,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-06 06:30](checks/2026-12.md#ch-lexwork-winterthur-city-20261206t063039z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
 | [2026-12-05 06:20](checks/2026-12.md#ch-lexwork-winterthur-city-20261205t062057z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 112 (0) | keine Änderung | — |
 | [2026-12-04 06:27](checks/2026-12.md#ch-lexwork-winterthur-city-20261204t062727z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
-| [2026-12-03 06:23](checks/2026-12.md#ch-lexwork-winterthur-city-20261203t062303z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
-| [2026-12-02 06:32](checks/2026-12.md#ch-lexwork-winterthur-city-20261202t063254z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
-| [2026-12-01 06:59](checks/2026-12.md#ch-lexwork-winterthur-city-20261201t065950z) | lexwork-winterthur-city | 30 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
-| [2026-11-30 07:02](checks/2026-11.md#ch-lexwork-winterthur-city-20261130t070213z) | lexwork-winterthur-city | 43 | 0 | 0 | 0 | 110 (0) | keine Änderung | — |
 
 ## Selbst prüfen
 
